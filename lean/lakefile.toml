@@ -1,0 +1,5 @@
+name = "DeltaLean"
+defaultTargets = ["DeltaLean"]
+
+[[lean_lib]]
+name = "DeltaLean"

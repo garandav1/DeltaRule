@@ -1,0 +1,65 @@
+cabal-version:      2.4
+name:               delta-polinomios
+version:            2.2.0
+synopsis:           Lógica proposicional mediante polinomios de Zhegalkin y regla de independencia (delta)
+description:
+  Traducción de fórmulas proposicionales a polinomios sobre F2 (polinomios de
+  Zhegalkin), derivada booleana, regla de independencia (regla delta),
+  refutación con la regla delta, simplificación de fórmulas, retracción
+  conservativa de teorías (Calculemus 2009) y retracción de conjuntos de
+  implicaciones y bases de Stem (CLA 2008, SCI 796 2019; traducción del
+  ImplicationRetractor en Scala).
+  Basado en la versión v1.5 (septiembre de 2009) más simplificaPF de v1.2.
+license:            NONE
+author:             José A. Alonso, Gonzalo A. Aranda-Corral
+maintainer:         Gonzalo A. Aranda-Corral
+category:           Logic
+build-type:         Simple
+extra-doc-files:    README.md
+
+common comun
+  default-language: Haskell2010
+  build-depends:    base >=4.9 && <5,
+                    containers >=0.5 && <1,
+                    QuickCheck >=2.10 && <3
+  ghc-options:      -Wno-tabs
+
+library
+  import:           comun
+  hs-source-dirs:   src
+  exposed-modules:  Logica
+                    Polinomios
+                    Simplificacion
+                    Retraccion
+                    Implicaciones
+                    FCA
+
+executable retractor
+  import:           comun
+  hs-source-dirs:   app
+  main-is:          Retractor.hs
+  build-depends:    delta-polinomios
+  ghc-options:      -O2
+
+test-suite propiedades
+  import:           comun
+  type:             exitcode-stdio-1.0
+  hs-source-dirs:   test
+  main-is:          Propiedades.hs
+  build-depends:    delta-polinomios
+
+benchmark rendimiento
+  import:           comun
+  type:             exitcode-stdio-1.0
+  hs-source-dirs:   bench
+  main-is:          Rendimiento.hs
+  build-depends:    delta-polinomios
+  ghc-options:      -O2
+
+benchmark experimentos
+  import:           comun
+  type:             exitcode-stdio-1.0
+  hs-source-dirs:   bench
+  main-is:          Experimentos.hs
+  build-depends:    delta-polinomios
+  ghc-options:      -O2

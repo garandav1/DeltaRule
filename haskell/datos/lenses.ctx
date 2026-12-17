@@ -1,0 +1,25 @@
+age=pre_presbyopic	age=presbyopic	age=young	prescription=hypermetrope	prescription=myope	astigmatic=no	astigmatic=yes	tear_rate=normal	tear_rate=reduced	lenses=hard	lenses=none	lenses=soft
+o0	age=young,astigmatic=no,lenses=none,prescription=myope,tear_rate=reduced
+o1	age=young,astigmatic=no,lenses=soft,prescription=myope,tear_rate=normal
+o2	age=young,astigmatic=yes,lenses=none,prescription=myope,tear_rate=reduced
+o3	age=young,astigmatic=yes,lenses=hard,prescription=myope,tear_rate=normal
+o4	age=young,astigmatic=no,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o5	age=young,astigmatic=no,lenses=soft,prescription=hypermetrope,tear_rate=normal
+o6	age=young,astigmatic=yes,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o7	age=young,astigmatic=yes,lenses=hard,prescription=hypermetrope,tear_rate=normal
+o8	age=pre_presbyopic,astigmatic=no,lenses=none,prescription=myope,tear_rate=reduced
+o9	age=pre_presbyopic,astigmatic=no,lenses=soft,prescription=myope,tear_rate=normal
+o10	age=pre_presbyopic,astigmatic=yes,lenses=none,prescription=myope,tear_rate=reduced
+o11	age=pre_presbyopic,astigmatic=yes,lenses=hard,prescription=myope,tear_rate=normal
+o12	age=pre_presbyopic,astigmatic=no,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o13	age=pre_presbyopic,astigmatic=no,lenses=soft,prescription=hypermetrope,tear_rate=normal
+o14	age=pre_presbyopic,astigmatic=yes,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o15	age=pre_presbyopic,astigmatic=yes,lenses=none,prescription=hypermetrope,tear_rate=normal
+o16	age=presbyopic,astigmatic=no,lenses=none,prescription=myope,tear_rate=reduced
+o17	age=presbyopic,astigmatic=no,lenses=none,prescription=myope,tear_rate=normal
+o18	age=presbyopic,astigmatic=yes,lenses=none,prescription=myope,tear_rate=reduced
+o19	age=presbyopic,astigmatic=yes,lenses=hard,prescription=myope,tear_rate=normal
+o20	age=presbyopic,astigmatic=no,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o21	age=presbyopic,astigmatic=no,lenses=soft,prescription=hypermetrope,tear_rate=normal
+o22	age=presbyopic,astigmatic=yes,lenses=none,prescription=hypermetrope,tear_rate=reduced
+o23	age=presbyopic,astigmatic=yes,lenses=none,prescription=hypermetrope,tear_rate=normal

@@ -22,6 +22,7 @@ Both developments use Lean `v4.37.0` (see `lean-toolchain`); DeltaMathlib uses M
   `ghc -O2 -isrc -outputdir build -o build/expaleatorio bench/ExpAleatorio.hs` (likewise for `ExpReales`). See `resultados/LEEME_experimentos_v3.md`.
 - `datos/`: formal contexts derived from the Orange 3.38.1 data sets `zoo`, `lenses`, `titanic` and `heart_disease` (nominal scaling; `convertir_orange.py`).
 - `resultados/`: raw results (CSV) used for the tables of the paper.
+- `src/Canonica.hs`, `bench/ExpCanonica.hs`, `resultados/concepts/`: canonical (Stem) basis from any implicational basis, and the experiments of the companion CONCEPTS paper (projecting Stem bases without the context).
 - `app/Retractor.hs`: command-line retractor (translation of the Scala `App.scala`).
 
 The Haskell README is in Spanish.

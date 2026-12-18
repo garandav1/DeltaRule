@@ -33,6 +33,7 @@ library
                     Retraccion
                     Implicaciones
                     FCA
+                    Canonica
 
 executable retractor
   import:           comun
